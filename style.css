@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: linear-gradient(rgba(255, 217, 0, 0.5), rgba(0, 0, 0, 0.568));
+}
+.container{
+    width: 100%;
+    height: 100vh;
+}
+.container .text {
+    width: 100%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+}
+.container .coin img{
+    width: 100%;
+    height: 70%;
+}
+.container .coin img{
+    width: 100%;
+}
+.container .coin img:active{
+    transform: skew(3deg);
+}
